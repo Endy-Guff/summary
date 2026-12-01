@@ -6,6 +6,7 @@ import protsentsMd from '../notes/math/percentages/protsenty.md?raw'
 import webVitalsMd from '../notes/frontend/performance/web-vitals.md?raw'
 import renderingNextjsMd from '../notes/frontend/rendering/rendering-nextjs.md?raw'
 import webpackChunksMd from '../notes/frontend/bundling/webpack-chunks-runtime.md?raw'
+import conditionalsMd from '../notes/english/grammar/conditionals-and-future-time-clauses.md?raw'
 import { parseMarkdown, mdToSearchText, extractHeadings, type Heading } from '../lib/markdown'
 
 // ── types ─────────────────────────────────────────────────────────────────────
@@ -78,6 +79,19 @@ export const categories: Category[] = [
         id: 'nodejs',
         label: 'Node.js',
         description: 'Event loop, thread pool, асинхронность, worker_threads, производительность',
+      },
+    ],
+  },
+  {
+    id: 'english',
+    label: 'Английский',
+    description: 'Грамматика: условные предложения, союзы времени, времена, типичные ловушки',
+    icon: '✎',
+    topics: [
+      {
+        id: 'grammar',
+        label: 'Грамматика',
+        description: 'Conditionals, future time clauses, союзы времени и их ловушки',
       },
     ],
   },
@@ -192,6 +206,18 @@ export const notes: Note[] = [
     html: parseMarkdown(protsentsMd),
     searchText: mdToSearchText(protsentsMd),
     headings: extractHeadings(protsentsMd),
+  },
+  {
+    id: 'conditionals-and-future-time-clauses',
+    title: 'Zero & First Conditionals, Future Time Clauses',
+    description: 'Нулевое и первое условное, союзы времени для будущего (when, as soon as, until, unless, in case) и правило «после них — не will»',
+    categoryId: 'english',
+    topicId: 'grammar',
+    tags: ['английский', 'english', 'грамматика', 'grammar', 'conditional', 'conditionals', 'zero conditional', 'first conditional', 'if', 'when', 'unless', 'in case', 'as soon as', 'until', 'before', 'after', 'once', 'future time clauses', 'will', 'present simple', 'present perfect'],
+    rawMd: conditionalsMd,
+    html: parseMarkdown(conditionalsMd),
+    searchText: mdToSearchText(conditionalsMd),
+    headings: extractHeadings(conditionalsMd),
   },
 ]
 
