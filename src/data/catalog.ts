@@ -2,6 +2,7 @@ import xssCsrfCspMd from '../notes/frontend/security/xss-csrf-csp.md?raw'
 import siteSamesiteOriginMd from '../notes/frontend/security/site-samesite-origin.md?raw'
 import eventLoopMd from '../notes/backend/nodejs/event-loop-thread-pool.md?raw'
 import streamsMd from '../notes/backend/nodejs/streams.md?raw'
+import cpuBoundMd from '../notes/backend/nodejs/cpu-bound-nodejs.md?raw'
 import protsentsMd from '../notes/math/percentages/protsenty.md?raw'
 import webVitalsMd from '../notes/frontend/performance/web-vitals.md?raw'
 import renderingNextjsMd from '../notes/frontend/rendering/rendering-nextjs.md?raw'
@@ -182,6 +183,18 @@ export const notes: Note[] = [
     html: parseMarkdown(streamsMd),
     searchText: mdToSearchText(streamsMd),
     headings: extractHeadings(streamsMd),
+  },
+  {
+    id: 'cpu-bound-nodejs',
+    title: 'CPU-bound в Node.js: Worker Threads и Child Process',
+    description: 'Процесс vs поток, I/O-bound vs CPU-bound, worker_threads, child_process, cluster, пул воркеров piscina, продакшн-паттерны в NestJS',
+    categoryId: 'backend',
+    topicId: 'nodejs',
+    tags: ['cpu-bound', 'worker threads', 'worker_threads', 'child process', 'child_process', 'node.js', 'nodejs', 'процесс', 'поток', 'process', 'thread', 'пул', 'piscina', 'spawn', 'exec', 'execfile', 'fork', 'cluster', 'sharedarraybuffer', 'очередь задач', 'bullmq', 'nestjs', 'производительность'],
+    rawMd: cpuBoundMd,
+    html: parseMarkdown(cpuBoundMd),
+    searchText: mdToSearchText(cpuBoundMd),
+    headings: extractHeadings(cpuBoundMd),
   },
   {
     id: 'webpack-chunks-runtime',
