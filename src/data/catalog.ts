@@ -3,6 +3,7 @@ import siteSamesiteOriginMd from '../notes/frontend/security/site-samesite-origi
 import eventLoopMd from '../notes/backend/nodejs/event-loop-thread-pool.md?raw'
 import streamsMd from '../notes/backend/nodejs/streams.md?raw'
 import cpuBoundMd from '../notes/backend/nodejs/cpu-bound-nodejs.md?raw'
+import dbIndexesMd from '../notes/backend/databases/db-indexes.md?raw'
 import protsentsMd from '../notes/math/percentages/protsenty.md?raw'
 import webVitalsMd from '../notes/frontend/performance/web-vitals.md?raw'
 import renderingNextjsMd from '../notes/frontend/rendering/rendering-nextjs.md?raw'
@@ -80,6 +81,11 @@ export const categories: Category[] = [
         id: 'nodejs',
         label: 'Node.js',
         description: 'Event loop, thread pool, асинхронность, worker_threads, производительность',
+      },
+      {
+        id: 'databases',
+        label: 'Базы данных',
+        description: 'Индексы, B+tree, PostgreSQL, MySQL, EXPLAIN, оптимизация запросов',
       },
     ],
   },
@@ -195,6 +201,18 @@ export const notes: Note[] = [
     html: parseMarkdown(cpuBoundMd),
     searchText: mdToSearchText(cpuBoundMd),
     headings: extractHeadings(cpuBoundMd),
+  },
+  {
+    id: 'db-indexes',
+    title: 'Индексы в базах данных',
+    description: 'B+tree, кластерный vs некластерный, составные и покрывающие индексы, когда индекс не работает, EXPLAIN',
+    categoryId: 'backend',
+    topicId: 'databases',
+    tags: ['базы данных', 'database', 'db', 'индексы', 'index', 'indexes', 'b-tree', 'b+tree', 'postgres', 'postgresql', 'mysql', 'innodb', 'sql', 'explain', 'seq scan', 'index scan', 'join', 'unique', 'primary key', 'внешний ключ', 'foreign key', 'gin', 'gist', 'brin', 'covering index', 'селективность', 'оптимизация', 'prisma', 'typeorm'],
+    rawMd: dbIndexesMd,
+    html: parseMarkdown(dbIndexesMd),
+    searchText: mdToSearchText(dbIndexesMd),
+    headings: extractHeadings(dbIndexesMd),
   },
   {
     id: 'webpack-chunks-runtime',

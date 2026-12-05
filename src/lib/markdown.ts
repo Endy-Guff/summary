@@ -6,6 +6,7 @@ import xml from 'highlight.js/lib/languages/xml'
 import css from 'highlight.js/lib/languages/css'
 import bash from 'highlight.js/lib/languages/bash'
 import json from 'highlight.js/lib/languages/json'
+import sql from 'highlight.js/lib/languages/sql'
 
 hljs.registerLanguage('javascript', javascript)
 hljs.registerLanguage('js', javascript)
@@ -17,6 +18,7 @@ hljs.registerLanguage('css', css)
 hljs.registerLanguage('bash', bash)
 hljs.registerLanguage('sh', bash)
 hljs.registerLanguage('json', json)
+hljs.registerLanguage('sql', sql)
 hljs.registerLanguage('jsx', javascript)
 
 function slugify(text: string): string {
