@@ -5,6 +5,7 @@ import streamsMd from '../notes/backend/nodejs/streams.md?raw'
 import cpuBoundMd from '../notes/backend/nodejs/cpu-bound-nodejs.md?raw'
 import v8JitMd from '../notes/backend/nodejs/v8-jit-hidden-classes-deoptimization.md?raw'
 import dbIndexesMd from '../notes/backend/databases/db-indexes.md?raw'
+import sqlKonspektMd from '../notes/backend/databases/sql-konspekt.md?raw'
 import protsentsMd from '../notes/math/percentages/protsenty.md?raw'
 import webVitalsMd from '../notes/frontend/performance/web-vitals.md?raw'
 import renderingNextjsMd from '../notes/frontend/rendering/rendering-nextjs.md?raw'
@@ -226,6 +227,18 @@ export const notes: Note[] = [
     html: parseMarkdown(dbIndexesMd),
     searchText: mdToSearchText(dbIndexesMd),
     headings: extractHeadings(dbIndexesMd),
+  },
+  {
+    id: 'sql-konspekt',
+    title: 'SQL-запросы с нуля',
+    description: 'SELECT, WHERE, ORDER BY, GROUP BY, JOIN, INSERT/UPDATE/DELETE. Как разобрать чужую БД, порядок выполнения запроса и типичные ошибки новичка',
+    categoryId: 'backend',
+    topicId: 'databases',
+    tags: ['sql', 'select', 'where', 'join', 'left join', 'inner join', 'group by', 'having', 'order by', 'limit', 'distinct', 'агрегатные функции', 'count', 'avg', 'подзапросы', 'insert', 'update', 'delete', 'транзакции', 'commit', 'rollback', 'null', 'coalesce', 'case', 'primary key', 'foreign key', 'postgres', 'postgresql', 'mysql', 'базы данных', 'для новичков', 'шпаргалка'],
+    rawMd: sqlKonspektMd,
+    html: parseMarkdown(sqlKonspektMd),
+    searchText: mdToSearchText(sqlKonspektMd),
+    headings: extractHeadings(sqlKonspektMd),
   },
   {
     id: 'webpack-chunks-runtime',
