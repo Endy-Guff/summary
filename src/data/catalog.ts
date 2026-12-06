@@ -3,6 +3,7 @@ import siteSamesiteOriginMd from '../notes/frontend/security/site-samesite-origi
 import eventLoopMd from '../notes/backend/nodejs/event-loop-thread-pool.md?raw'
 import streamsMd from '../notes/backend/nodejs/streams.md?raw'
 import cpuBoundMd from '../notes/backend/nodejs/cpu-bound-nodejs.md?raw'
+import v8JitMd from '../notes/backend/nodejs/v8-jit-hidden-classes-deoptimization.md?raw'
 import dbIndexesMd from '../notes/backend/databases/db-indexes.md?raw'
 import protsentsMd from '../notes/math/percentages/protsenty.md?raw'
 import webVitalsMd from '../notes/frontend/performance/web-vitals.md?raw'
@@ -80,7 +81,7 @@ export const categories: Category[] = [
       {
         id: 'nodejs',
         label: 'Node.js',
-        description: 'Event loop, thread pool, асинхронность, worker_threads, производительность',
+        description: 'Event loop, thread pool, асинхронность, worker_threads, V8, JIT, производительность',
       },
       {
         id: 'databases',
@@ -201,6 +202,18 @@ export const notes: Note[] = [
     html: parseMarkdown(cpuBoundMd),
     searchText: mdToSearchText(cpuBoundMd),
     headings: extractHeadings(cpuBoundMd),
+  },
+  {
+    id: 'v8-jit-hidden-classes',
+    title: 'V8: JIT-компиляция, hidden classes, деоптимизация',
+    description: 'Тиры V8 (Ignition, Sparkplug, Maglev, TurboFan), inline caches, hidden classes, element kinds массивов, деопт и чек-лист быстрого кода',
+    categoryId: 'backend',
+    topicId: 'nodejs',
+    tags: ['v8', 'jit', 'turbofan', 'maglev', 'ignition', 'sparkplug', 'hidden classes', 'map', 'shapes', 'деоптимизация', 'deopt', 'деопт', 'inline caches', 'ic', 'мономорфизм', 'полиморфизм', 'мегаморфизм', 'element kinds', 'feedback', 'osr', 'инлайнинг', 'node.js', 'nodejs', 'движок', 'оптимизация', 'производительность', 'dictionary mode'],
+    rawMd: v8JitMd,
+    html: parseMarkdown(v8JitMd),
+    searchText: mdToSearchText(v8JitMd),
+    headings: extractHeadings(v8JitMd),
   },
   {
     id: 'db-indexes',
