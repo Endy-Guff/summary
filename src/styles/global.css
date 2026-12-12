@@ -444,6 +444,28 @@ button { cursor: pointer; font: inherit; border: none; background: none; }
   margin: 8px 0;
 }
 
+/* collapsible blocks (details/summary) */
+.note-body details {
+  margin-top: 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-2);
+}
+.note-body details summary {
+  cursor: pointer;
+  padding: 8px 12px;
+  font-weight: 600;
+  color: var(--text-2);
+  user-select: none;
+}
+.note-body details summary:hover { color: var(--accent); }
+.note-body details[open] summary {
+  border-bottom: 1px solid var(--border-2);
+}
+.note-body details > :not(summary) {
+  margin: 10px 12px;
+}
+
 /* ── highlight.js theme (dark/light adaptive) ───────────────────────────────── */
 .hljs { color: var(--text); }
 
