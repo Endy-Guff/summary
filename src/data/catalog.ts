@@ -4,6 +4,7 @@ import eventLoopMd from '../notes/backend/nodejs/event-loop-thread-pool.md?raw'
 import streamsMd from '../notes/backend/nodejs/streams.md?raw'
 import cpuBoundMd from '../notes/backend/nodejs/cpu-bound-nodejs.md?raw'
 import v8JitMd from '../notes/backend/nodejs/v8-jit-hidden-classes-deoptimization.md?raw'
+import gcLeaksMd from '../notes/backend/nodejs/nodejs-gc-and-memory-leaks.md?raw'
 import dbIndexesMd from '../notes/backend/databases/db-indexes.md?raw'
 import sqlKonspektMd from '../notes/backend/databases/sql-konspekt.md?raw'
 import protsentsMd from '../notes/math/percentages/protsenty.md?raw'
@@ -82,7 +83,7 @@ export const categories: Category[] = [
       {
         id: 'nodejs',
         label: 'Node.js',
-        description: 'Event loop, thread pool, асинхронность, worker_threads, V8, JIT, производительность',
+        description: 'Event loop, thread pool, асинхронность, worker_threads, V8, JIT, сборщик мусора, память, утечки',
       },
       {
         id: 'databases',
@@ -215,6 +216,18 @@ export const notes: Note[] = [
     html: parseMarkdown(v8JitMd),
     searchText: mdToSearchText(v8JitMd),
     headings: extractHeadings(v8JitMd),
+  },
+  {
+    id: 'nodejs-gc-and-memory-leaks',
+    title: 'Сборщик мусора в Node.js и утечки памяти',
+    description: 'Куча V8 и её зоны, Scavenge и Mark-Compact, Orinoco и паузы GC, источники утечек, WeakMap/WeakRef, диагностика: --trace-gc, heap-снапшоты, Retainers, кейсы NestJS',
+    categoryId: 'backend',
+    topicId: 'nodejs',
+    tags: ['gc', 'сборщик мусора', 'garbage collector', 'утечки памяти', 'memory leaks', 'v8', 'heap', 'куча', 'new space', 'old space', 'scavenge', 'mark-compact', 'orinoco', 'stop-the-world', 'write barrier', 'tri-color', 'промоушн', 'promotion', 'live set', 'weakmap', 'weakset', 'weakref', 'finalizationregistry', 'ephemeron', 'eventemitter', 'maxlistenersexceededwarning', 'setinterval', 'cleartimeout', 'замыкание', 'closure', 'кэш', 'lru', 'ttl', 'oom', 'oomkilled', 'rss', 'heapused', 'external', 'arraybuffers', 'trace-gc', 'max-old-space-size', 'heap snapshot', 'снапшот', 'retainers', 'retained size', 'shallow size', 'nestjs', 'singleton', 'onevent', 'schedulerregistry', 'websocket gateway', 'multer', 'node.js', 'nodejs', 'память', 'производительность'],
+    rawMd: gcLeaksMd,
+    html: parseMarkdown(gcLeaksMd),
+    searchText: mdToSearchText(gcLeaksMd),
+    headings: extractHeadings(gcLeaksMd),
   },
   {
     id: 'db-indexes',
